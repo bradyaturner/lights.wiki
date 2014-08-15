@@ -16,5 +16,6 @@ lights schedule --rgb 200,200,200 --time 21:15 --days all
 lights set --brightness 200 --lights 1,2,3
 lights set --brightness max --lights all
 lights create group --lights 1,2,3 --name ceiling_light
-lights set --rgb 200,200,200 --group ceiling_light
+lights set --rgb 200,200,200 --groups ceiling_light
+lights set --color red --groups ceiling_light,lamp
 ````

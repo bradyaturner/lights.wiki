@@ -1,0 +1,20 @@
+````
+lights on --lights 1,2,3,4,5 -r 200 -g 200 -b 200
+lights on --lights 1,2,3,4,5 --rgb 200,200,200
+lights on --lights 1,2,3,4,5 -h 100 -v 100
+lights on --lights all
+lights off --lights all
+lights on --groups lamp
+lights on --groups lamp --lights 1
+lights fade --from --rgb 200,200,200 --to --rgb 200,200,200 --duration 25
+lights fade --from -hv 100,100 --to --rgb 200,200,200 --duration 100
+lights connect ??
+lights scene --scene Reading
+lights schedule --scene Concentrate --time 7:15 --days MTWRF
+lights schedule --scene Concentrate --time 7:15 --days mtwrf
+lights schedule --rgb 200,200,200 --time 21:15 --days all
+lights set --brightness 200 --lights 1,2,3
+lights set --brightness max --lights all
+lights create group --lights 1,2,3 --name ceiling_light
+lights set --rgb 200,200,200 --group ceiling_light
+````

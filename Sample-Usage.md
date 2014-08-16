@@ -16,7 +16,8 @@ lights schedule --scene Relax --time 8pm --days Monday,Tuesday
 lights set --brightness 200 --lights 1,2,3
 lights set --brightness max --lights all
 lights set --brightness 50% --groups lamp
-lights create group --lights 1,2,3 --name ceiling_light
+lights group --lights 1,2,3 --name ceiling_light
+lights ungroup --name ceiling_light
 lights set --rgb 200,200,200 --groups ceiling_light
 lights set --color red --groups ceiling_light,lamp
 lights set --scene Reading

@@ -9,7 +9,6 @@ lights on --groups lamp --lights 1
 lights fade --from --rgb 200,200,200 --to --rgb 200,200,200 --duration 25
 lights fade --from -hv 100,100 --to --rgb 200,200,200 --duration 100
 lights connect ??
-lights scene --scene Reading
 lights schedule --scene Concentrate --time 7:15 --days MTWRF
 lights schedule --scene Concentrate --time 7:15 --days mtwrf
 lights schedule --rgb 200,200,200 --time 21:15 --days all
@@ -20,4 +19,5 @@ lights set --brightness 50% --groups lamp
 lights create group --lights 1,2,3 --name ceiling_light
 lights set --rgb 200,200,200 --groups ceiling_light
 lights set --color red --groups ceiling_light,lamp
+lights set --scene Reading
 ````

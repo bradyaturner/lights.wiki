@@ -1,5 +1,6 @@
 ````
-lights connect ??
+lights config --username username --ip bridge_ip
+lights list
 lights on --lights all
 lights off --lights all
 lights on --groups lamp

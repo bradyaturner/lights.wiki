@@ -1,7 +1,12 @@
-````
+### Implemented
+```
 lights config --username username --ip bridge_ip
 lights register
 lights list
+```
+
+### Not Implemented
+```
 lights on --lights all
 lights off --lights all
 lights on --groups lamp
@@ -23,4 +28,4 @@ lights schedule --scene Concentrate --time 7:15 --days MTWRF
 lights schedule --scene Concentrate --time 7:15 --days mtwrf
 lights schedule --rgb 200,200,200 --time 21:15 --days all
 lights schedule --scene Relax --time 8pm --days Monday,Tuesday
-````
+```

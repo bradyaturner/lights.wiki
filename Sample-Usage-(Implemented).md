@@ -17,11 +17,3 @@ lights register     // Register username with hub
 
 lights list     // List Hue bulbs in system
 ```
-
-### Quick Setup
-```
-lights discover -s
-lights config -f --user username
-lights register
-lights list
-```

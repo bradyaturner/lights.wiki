@@ -22,4 +22,5 @@ lights schedule --scene Relax --time 8pm --days Monday,Tuesday
 ```
 
 set && fade are basically the same thing, only fade requires a duration argument
+
 on is basically the same thing but requires no arguments besides lights or groups

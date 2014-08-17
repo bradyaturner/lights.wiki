@@ -3,6 +3,7 @@
 lights config --username username --ip bridge_ip
 lights register
 lights list
+lights on|off --lights <all|1,2,3>
 ```
 
 ### Not Implemented

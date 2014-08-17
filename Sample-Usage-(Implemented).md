@@ -15,5 +15,8 @@ lights config --force
 
 lights register     // Register username with hub
 
+lights on|off --lights 1,2,3,4   // Turn selected lights on/off
+lights on|off -l all     // Turn all lights on/off
+
 lights list     // List Hue bulbs in system
 ```

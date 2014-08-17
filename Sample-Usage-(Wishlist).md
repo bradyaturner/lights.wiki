@@ -8,8 +8,6 @@ lights on|off --lights <all|1,2,3>
 
 ### Not Implemented
 ```
-lights on --lights all
-lights off --lights all
 lights on --groups lamp
 lights on --groups lamp --lights 1
 lights on --lights 1,2,3,4,5 -r 200 -g 200 -b 200

@@ -20,3 +20,6 @@ lights schedule --scene Concentrate --time 7:15 --days mtwrf
 lights schedule --rgb 200,200,200 --time 21:15 --days all
 lights schedule --scene Relax --time 8pm --days Monday,Tuesday
 ```
+
+set && fade are basically the same thing, only fade requires a duration argument
+on is basically the same thing but requires no arguments besides lights or groups

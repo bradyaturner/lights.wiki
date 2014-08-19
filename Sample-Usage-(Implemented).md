@@ -1,25 +1,25 @@
 ### Implemented Commands
 ```
-lights discover     // Discover Hue bridges on network
-lights discover -s  // Save the first discovered bridge to config file
-lights discover --save
+hue discover     // Discover Hue bridges on network
+hue discover -s  // Save the first discovered bridge to config file
+hue discover --save
 
-lights config -l    // List configuration settings
-lights config --list
-lights config --user username   // Set username
-lights config -u username
-lights config --ip ip     // Set bridge IP
-lights config -i ip
-lights config -f     // Don't ask user to overwrite existing config file
-lights config --force
+hue config -l    // List configuration settings
+hue config --list
+hue config --user username   // Set username
+hue config -u username
+hue config --ip ip     // Set bridge IP
+hue config -i ip
+hue config -f     // Don't ask user to overwrite existing config file
+hue config --force
 
-lights register     // Register username with hub
+hue register     // Register username with hub
 
-lights list     // List Hue bulbs in system
+hue list     // List Hue bulbs in system
 
-lights on|off --lights 1,2,3,4   // Turn selected lights on/off
-lights on|off -l all     // Turn all lights on/off
+hue on|off --lights 1,2,3,4   // Turn selected lights on/off
+hue on|off -l all     // Turn all lights on/off
 
-lights set --lights all --on     // Set lights to on
-lights set --lights 1,2,3,4 --off     // Set lights to off
+hue set --lights all --on     // Set lights to on
+hue set --lights 1,2,3,4 --off     // Set lights to off
 ```

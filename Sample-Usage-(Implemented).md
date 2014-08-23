@@ -25,4 +25,10 @@ hue on|off -l all     // Turn all lights on/off
 
 hue set --lights all --on     // Set lights to on
 hue set --lights 1,2,3,4 --off     // Set lights to off
+hue set -l all --hue 65000 --sat 255
+hue set -l all -h 65000 -s 0
+hue set --brightness 255
+hue set -b 0
+hue set --ct 500
+hue set -c 153
 ```

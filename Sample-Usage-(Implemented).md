@@ -16,6 +16,9 @@ hue config --force
 hue register     // Register username with hub
 
 hue list     // List Hue bulbs in system
+hue list lights   // List hue bulbs in system
+hue list groups   // List groups in system
+hue list sensors  // List sensors in system
 
 hue on|off --lights 1,2,3,4   // Turn selected lights on/off
 hue on|off -l all     // Turn all lights on/off

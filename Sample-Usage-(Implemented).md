@@ -32,4 +32,6 @@ hue set -b 0
 hue set --ct 500     // Set color temperature
 hue set -c 153
 hue set --effect colorloop|none     // Set effect to 'colorloop' or 'none'
+hue set --on --duration 10 // Apply transition duration (in seconds) to set operation
+hue set -h 65000 -d 5
 ```

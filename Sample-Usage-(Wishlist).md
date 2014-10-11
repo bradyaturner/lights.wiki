@@ -1,17 +1,24 @@
 ### Not Implemented
 ```
-hue on --groups lamp
-hue on --groups lamp --lights 1
-hue on --lights 1,2,3,4,5 -r 200 -g 200 -b 200
-hue on --lights 1,2,3,4,5 --rgb 200,200,200
-hue set --rgb 200,200,200 --groups ceiling
-hue set --color red --groups ceiling,lamp
-hue set --brightness 50% --groups lamp
-hue set --scene Reading
-hue group --lights 1,2,3 --name ceiling
-hue ungroup --name ceiling
-hue schedule --scene Concentrate --time 7:15 --days MTWRF
-hue schedule --scene Concentrate --time 7:15 --days mtwrf
-hue schedule --rgb 200,200,200 --time 21:15 --days all
-hue schedule --scene Relax --time 8pm --days Monday,Tuesday
+lights create group --lights 1,2,3,4
+lights create scene --lights 1,2,3 --name "My Scene"
+lights delete scene "My Scene"
+```
+
+```
+lights 
+lights on --groups lamp
+lights on --groups lamp --lights 1
+lights on --lights 1,2,3,4,5 -r 200 -g 200 -b 200
+lights on --lights 1,2,3,4,5 --rgb 200,200,200
+lights set --rgb 200,200,200 --groups ceiling
+lights set --color red --groups ceiling,lamp
+lights set --brightness 50% --groups lamp
+lights set --scene Reading
+lights group --lights 1,2,3 --name ceiling
+lights ungroup --name ceiling
+lights schedule --scene Concentrate --time 7:15 --days MTWRF
+lights schedule --scene Concentrate --time 7:15 --days mtwrf
+lights schedule --rgb 200,200,200 --time 21:15 --days all
+lights schedule --scene Relax --time 8pm --days Monday,Tuesday
 ```

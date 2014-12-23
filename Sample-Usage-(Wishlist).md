@@ -1,6 +1,5 @@
 ### Not Implemented
 ```
-lights create group --lights 1,2,3,4
 lights create scene --lights 1,2,3 --name "My Scene"
 lights delete scene "My Scene"
 ```

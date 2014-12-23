@@ -38,4 +38,7 @@ hue set --alert none|select|lselect  // Set alert
 hue set -a select -l all
 hue set --xy 0.225,0.655    // Set xy
 hue set -z 0.225,0.655 -l all
+
+lights create group --lights 1,2,3,4
+lights delete group --id 1
 ```

@@ -40,5 +40,7 @@ hue set --xy 0.225,0.655    // Set xy
 hue set -z 0.225,0.655 -l all
 
 lights create group --lights 1,2,3,4
-lights delete group --id 1
+lights delete group <group id>
+
+lights delete user <user id>
 ```

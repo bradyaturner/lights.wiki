@@ -6,8 +6,6 @@ hue discover --save
 
 hue config -l    // List configuration settings
 hue config --list
-hue config --user username   // Set username
-hue config -u username
 hue config --ip ip     // Set bridge IP
 hue config -i ip
 hue config -f     // Don't ask user to overwrite existing config file
